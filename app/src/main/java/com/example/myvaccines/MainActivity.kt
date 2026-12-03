@@ -74,11 +74,11 @@ class MainActivity : AppCompatActivity() {
             )
 
             // Qui puoi passare 'paziente' alla logica di calcolo raccomandazioni
-            Toast.makeText(
-                this,
-                "Età: ${paziente.eta}, Terapie: ${paziente.terapiaBiologica.size}, Condizioni: ${paziente.condizioniCliniche.size}",
-                Toast.LENGTH_SHORT
-            ).show()
+            val elab = ElaborazioneVaccini(paziente = paziente);
+            val raccomandazioni: List<String> = elab.calcolaRaccomandazioni();
+            for(i: String in raccomandazioni){
+                println(i);
+            }
         }
     }
 
