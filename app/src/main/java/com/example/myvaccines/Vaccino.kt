@@ -1,8 +1,17 @@
 package com.example.myvaccines
 
-data class Vaccino(
-    val nome: String,
-    val tipo: String, 
-    val descrizione: String,
-    val linkLineeGuida: String
-)
+enum class Vaccino( val nameStr: String){
+    ANTINFLUENZALE ("Antinfluenzale"),
+    PNEUMOCOCCO ("Anti-Pneumococco"),
+    MENINGOCOCCO ("Anti-Meningococco"),
+    HPV("PapillomaVirus"),
+    DTP ("Tetano-Difterite"),
+    RSV ("Anti-RSV"),
+    ZOSTER ("Anti-Herpes-Zoster"),
+    EPATITEB ("Epatite B ");
+
+    fun getNameString(): String{
+        return this.nameStr;
+    }
+
+}
