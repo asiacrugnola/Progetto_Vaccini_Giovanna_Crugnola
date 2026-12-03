@@ -6,7 +6,8 @@ enum class Condizioni (val nameStr: String){
     PATOLOGIE_CARDIACHE(nameStr = "Patologie Cardiache"),
     PATOLOGIE_RESPIRATORIE("Patologie Respiratorie"),
     PATOLOGIE_METABOLICHE("Patologie Metaboliche"),
-    IMMUNODEPRESSIONE("Immunodepressione");
+    IMMUNODEPRESSIONE("Immunodepressione"),
+    IMMUNOSOPPRESSIONE(nameStr = "Immunosoppressione");
 
     fun getNameString(): String{
         return this.nameStr;
